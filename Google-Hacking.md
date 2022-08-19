@@ -1,0 +1,2 @@
+To see a list of some keywords, look at the `Google Hacking 101.pdf` file  
+To see some new findings, you can check the Google hacking database at [GHDB](https://www.exploit-db.com/google-hacking-database)
