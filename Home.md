@@ -5,5 +5,5 @@
 * [Google Hacking](https://github.com/condorsec57/hacking_studying/wiki/Google-Hacking)  
 * [Netcraft](https://github.com/condorsec57/hacking_studying/wiki/Netcraft)  
 * [Whois](https://github.com/condorsec57/hacking_studying/wiki/Whois)  
-* [Shodan](#)  
+* [Shodan](https://github.com/condorsec57/hacking_studying/wiki/Shodan)  
 * [DNS Gathering](#)
