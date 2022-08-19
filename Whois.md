@@ -1,0 +1,1 @@
+Whois gives a lot of informations but nowadays most info is protected by privacy settings so often you don't get the right information.
