@@ -2,7 +2,7 @@
 ## Content
 ### Reconnaissance
 [Passive Reconnaissance](https://github.com/condorsec57/hacking_studying/wiki/Passive-Reconnaissance)  
-* [Google Hacking](#)  
+* [Google Hacking](https://github.com/condorsec57/hacking_studying/wiki/Google-Hacking)  
 * [Netcraft](#)  
 * [Whois](#)  
 * [Shodan](#)  
