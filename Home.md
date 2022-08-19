@@ -4,6 +4,6 @@
 [Passive Reconnaissance](https://github.com/condorsec57/hacking_studying/wiki/Passive-Reconnaissance)  
 * [Google Hacking](https://github.com/condorsec57/hacking_studying/wiki/Google-Hacking)  
 * [Netcraft](https://github.com/condorsec57/hacking_studying/wiki/Netcraft)  
-* [Whois](#)  
+* [Whois](https://github.com/condorsec57/hacking_studying/wiki/Whois)  
 * [Shodan](#)  
 * [DNS Gathering](#)
