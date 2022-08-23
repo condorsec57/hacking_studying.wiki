@@ -9,4 +9,5 @@ Basic scans:
 TCP scan: `nmap -sT 000.000.000.000`  
 UDP scan: `nmap -sU 000.000.000.000`  
 To personalize the ports, we'll use the `-p` option  
-
+To get more information, we can add the `-A` switch  
+We will also get information on the service version running on the computer  
